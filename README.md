@@ -1,19 +1,10 @@
-<p align="center">
-  <img src="./banner.jpg" alt="Salom, dunyo! Men Sayfulloh" width="100%" />
-</p>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=SIZNING_GITHUB_USERNAME&color=blue&style=flat-square" alt="Profilni ko'rishlar soni" />
-</p>
-
----
+# Salom, dunyo! 👋 Men Sayfulloh
 
 👨‍💻 Men dasturlash va texnologiyalar olamiga qiziqadigan dasturchiman. Hozirda yangi bilimlarni o'rganish va qiziqarli loyihalar ustida ishlash bilan bandman.
 
-- 🔭 Hozirda **[Loyihangiz nomi]** ustida ishlayapman.
-- 🌱 Hozirda **[O'rganayotgan texnologiyangiz]** ni o'rganmoqdaman.
+- 🔭 Hozirda **yangi loyihalar** ustida ishlayapman.
+- 🌱 Hozirda **zamonaviy texnologiyalarni** o'rganmoqdaman.
 - 💬 Mendan veb-dasturlash va boshqa texnologik mavzularda so'rashingiz mumkin.
-- 📫 Menga bog'lanish uchun: [Emailingiz/Telegramingiz]
 
 ---
 
@@ -28,18 +19,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
-</p>
-
----
-
-### 📊 GitHub Statistika:
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=SIZNING_GITHUB_USERNAME&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-languages/?username=SIZNING_GITHUB_USERNAME&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 ---
