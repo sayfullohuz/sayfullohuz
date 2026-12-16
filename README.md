@@ -5,6 +5,7 @@
 - 🔭 Hozirda **yangi loyihalar** ustida ishlayapman.
 - 🌱 Hozirda **zamonaviy texnologiyalarni** o'rganmoqdaman.
 - 💬 Mendan veb-dasturlash va boshqa texnologik mavzularda so'rashingiz mumkin.
+- 📫 Menga bog'lanish uchun: [@ravshanbekov_sayfulloh](https://t.me/ravshanbekov_sayfulloh)
 
 ---
 
@@ -18,13 +19,4 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
-</p>
-
----
-
-### 🌐 Ijtimoiy tarmoqlar:
-
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/telegram_username)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin_username)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/instagram_username)
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width
