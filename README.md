@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SIZNING_GITHUB_USERNAME/SIZNING_GITHUB_USERNAME/main/banner.png" alt="Salom, dunyo! Men Sayfulloh" width="100%" />
+  <img src="./banner.jpg" alt="Salom, dunyo! Men Sayfulloh" width="100%" />
 </p>
 
 <p align="left">
@@ -35,4 +35,17 @@
 ### 📊 GitHub Statistika:
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=SIZNING_GITHUB_USERNAME&show_icons=true&theme=radical" alt="Git
+  <img src="https://github-readme-stats.vercel.app/api?username=SIZNING_GITHUB_USERNAME&show_icons=true&theme=radical" alt="GitHub Stats" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-languages/?username=SIZNING_GITHUB_USERNAME&layout=compact&theme=radical" alt="Top Languages" />
+</p>
+
+---
+
+### 🌐 Ijtimoiy tarmoqlar:
+
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/telegram_username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin_username)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/instagram_username)
